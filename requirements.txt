@@ -1,0 +1,16 @@
+# Interfaz web
+streamlit>=1.26.0,<2.0
+
+# Procesamiento de lenguaje natural
+spacy>=3.7.0,<4.0
+textblob>=0.17.1
+
+# Modelos de lenguaje
+torch>=2.1.0,<3.0
+transformers>=4.34.0,<5.0
+
+# Descarga recomendada del modelo de spaCy español
+# Se recomienda correr: python -m spacy download es_core_news_sm
+
+# Dependencias auxiliares (generalmente incluidas en Python estándar)
+regex>=2023.10.1
